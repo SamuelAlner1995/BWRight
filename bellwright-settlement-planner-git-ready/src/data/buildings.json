@@ -1,0 +1,807 @@
+{
+  "version": 2,
+  "source": "Bellwright Wiki category and village-improvement roster (compiled 2026-04-18)",
+  "notes": "This roster is sourced from Bellwright Wiki building categories and village-improvement pages. Village-decoration-only entries are intentionally omitted. Dimensions are still planning placeholders until measured in-game.",
+  "buildings": [
+    {
+      "id": "personal-shack",
+      "name": "Personal Shack",
+      "widthMeters": 5,
+      "heightMeters": 4,
+      "tags": ["housing", "player", "starter"],
+      "color": "#f0b36f"
+    },
+    {
+      "id": "housing-tent",
+      "name": "Housing Tent",
+      "widthMeters": 8,
+      "heightMeters": 6,
+      "tags": ["housing", "player", "starter"],
+      "color": "#d8a86f"
+    },
+    {
+      "id": "house",
+      "name": "House",
+      "widthMeters": 10,
+      "heightMeters": 8,
+      "tags": ["housing", "management"],
+      "color": "#f2b26b"
+    },
+    {
+      "id": "big-house",
+      "name": "Big House",
+      "widthMeters": 14,
+      "heightMeters": 10,
+      "tags": ["housing", "management"],
+      "color": "#ef9d5b"
+    },
+    {
+      "id": "cabin",
+      "name": "Cabin",
+      "widthMeters": 8,
+      "heightMeters": 6,
+      "tags": ["housing", "player-house"],
+      "color": "#d78b45"
+    },
+    {
+      "id": "cottage",
+      "name": "Cottage",
+      "widthMeters": 10,
+      "heightMeters": 8,
+      "tags": ["housing", "player-house"],
+      "color": "#d17f48"
+    },
+    {
+      "id": "lodge",
+      "name": "Lodge",
+      "widthMeters": 12,
+      "heightMeters": 9,
+      "tags": ["housing", "player-house"],
+      "color": "#c97543"
+    },
+    {
+      "id": "inn",
+      "name": "Inn",
+      "widthMeters": 16,
+      "heightMeters": 12,
+      "tags": ["housing", "cooking", "service"],
+      "color": "#b86e4e"
+    },
+    {
+      "id": "tavern",
+      "name": "Tavern",
+      "widthMeters": 15,
+      "heightMeters": 11,
+      "tags": ["housing", "cooking", "service"],
+      "color": "#a86a53"
+    },
+    {
+      "id": "outhouse",
+      "name": "Outhouse",
+      "widthMeters": 4,
+      "heightMeters": 4,
+      "tags": ["management", "utility"],
+      "color": "#7f6f5f"
+    },
+    {
+      "id": "research-desk",
+      "name": "Research Desk",
+      "widthMeters": 4,
+      "heightMeters": 3,
+      "tags": ["research", "starter"],
+      "color": "#5f84c9"
+    },
+    {
+      "id": "town-hall",
+      "name": "Town Hall",
+      "widthMeters": 18,
+      "heightMeters": 14,
+      "tags": ["research", "management", "hall"],
+      "color": "#537bb7"
+    },
+    {
+      "id": "village-hall",
+      "name": "Village Hall",
+      "widthMeters": 20,
+      "heightMeters": 14,
+      "tags": ["research", "management", "hall"],
+      "color": "#4b70aa"
+    },
+    {
+      "id": "camp-chest",
+      "name": "Camp Chest",
+      "widthMeters": 3,
+      "heightMeters": 2,
+      "tags": ["storage", "starter"],
+      "color": "#9c8d6d"
+    },
+    {
+      "id": "stockpile",
+      "name": "Stockpile",
+      "widthMeters": 10,
+      "heightMeters": 10,
+      "tags": ["storage", "logistics"],
+      "color": "#8f8a73"
+    },
+    {
+      "id": "barn",
+      "name": "Barn",
+      "widthMeters": 14,
+      "heightMeters": 10,
+      "tags": ["storage", "farming"],
+      "color": "#9e7a47"
+    },
+    {
+      "id": "food-cellar",
+      "name": "Food Cellar",
+      "widthMeters": 10,
+      "heightMeters": 8,
+      "tags": ["storage", "food"],
+      "color": "#7f8a6f"
+    },
+    {
+      "id": "library",
+      "name": "Library",
+      "widthMeters": 10,
+      "heightMeters": 8,
+      "tags": ["storage", "knowledge"],
+      "color": "#7282a0"
+    },
+    {
+      "id": "warehouse",
+      "name": "Warehouse",
+      "widthMeters": 18,
+      "heightMeters": 12,
+      "tags": ["storage", "logistics"],
+      "color": "#6a8f74"
+    },
+    {
+      "id": "weapon-rack",
+      "name": "Weapon Rack",
+      "widthMeters": 3,
+      "heightMeters": 2,
+      "tags": ["storage", "defense"],
+      "color": "#6f8091"
+    },
+    {
+      "id": "campfire",
+      "name": "Campfire",
+      "widthMeters": 2,
+      "heightMeters": 2,
+      "tags": ["cooking", "starter"],
+      "color": "#d08757"
+    },
+    {
+      "id": "campfire-with-cauldron",
+      "name": "Campfire with Cauldron",
+      "widthMeters": 3,
+      "heightMeters": 3,
+      "tags": ["cooking", "starter"],
+      "color": "#c97b4d"
+    },
+    {
+      "id": "bakery",
+      "name": "Bakery",
+      "widthMeters": 10,
+      "heightMeters": 8,
+      "tags": ["cooking", "production"],
+      "color": "#d98b5f"
+    },
+    {
+      "id": "cob-oven",
+      "name": "Cob Oven",
+      "widthMeters": 5,
+      "heightMeters": 4,
+      "tags": ["cooking", "production"],
+      "color": "#be764c"
+    },
+    {
+      "id": "smoking-rack",
+      "name": "Smoking Rack",
+      "widthMeters": 4,
+      "heightMeters": 2,
+      "tags": ["cooking", "processing"],
+      "color": "#8a674e"
+    },
+    {
+      "id": "smoking-rack-campfire",
+      "name": "Smoking Rack Campfire",
+      "widthMeters": 4,
+      "heightMeters": 3,
+      "tags": ["cooking", "processing"],
+      "color": "#7f5c47"
+    },
+    {
+      "id": "simple-workbench",
+      "name": "Simple Workbench",
+      "widthMeters": 5,
+      "heightMeters": 4,
+      "tags": ["crafting", "starter"],
+      "color": "#598fd1"
+    },
+    {
+      "id": "workshop",
+      "name": "Workshop",
+      "widthMeters": 12,
+      "heightMeters": 8,
+      "tags": ["crafting", "production"],
+      "color": "#4c8bf5"
+    },
+    {
+      "id": "toolmaker",
+      "name": "Toolmaker",
+      "widthMeters": 10,
+      "heightMeters": 8,
+      "tags": ["crafting", "production"],
+      "color": "#5d88e1"
+    },
+    {
+      "id": "blacksmith",
+      "name": "Blacksmith",
+      "widthMeters": 10,
+      "heightMeters": 8,
+      "tags": ["crafting", "metal"],
+      "color": "#5a7aa4"
+    },
+    {
+      "id": "armourer",
+      "name": "Armourer",
+      "widthMeters": 12,
+      "heightMeters": 8,
+      "tags": ["crafting", "metal", "armor"],
+      "color": "#547196"
+    },
+    {
+      "id": "weaver-hut",
+      "name": "Weaver Hut",
+      "widthMeters": 10,
+      "heightMeters": 8,
+      "tags": ["crafting", "textiles"],
+      "color": "#7d6fc3"
+    },
+    {
+      "id": "weaver-loom",
+      "name": "Weaver Loom",
+      "widthMeters": 4,
+      "heightMeters": 3,
+      "tags": ["crafting", "textiles"],
+      "color": "#8b78cf"
+    },
+    {
+      "id": "tanners-hut",
+      "name": "Tanner's Hut",
+      "widthMeters": 10,
+      "heightMeters": 8,
+      "tags": ["crafting", "leather"],
+      "color": "#8d6b55"
+    },
+    {
+      "id": "tanning-rack",
+      "name": "Tanning Rack",
+      "widthMeters": 4,
+      "heightMeters": 3,
+      "tags": ["crafting", "leather"],
+      "color": "#907258"
+    },
+    {
+      "id": "pit-saw",
+      "name": "Pit Saw",
+      "widthMeters": 8,
+      "heightMeters": 4,
+      "tags": ["crafting", "wood"],
+      "color": "#8f6a44"
+    },
+    {
+      "id": "lumbermill",
+      "name": "Lumbermill",
+      "widthMeters": 16,
+      "heightMeters": 12,
+      "tags": ["harvesting", "wood", "production"],
+      "color": "#7b6242"
+    },
+    {
+      "id": "thresher",
+      "name": "Thresher",
+      "widthMeters": 8,
+      "heightMeters": 6,
+      "tags": ["crafting", "farming"],
+      "color": "#9f8b52"
+    },
+    {
+      "id": "windmill",
+      "name": "Windmill",
+      "widthMeters": 14,
+      "heightMeters": 12,
+      "tags": ["crafting", "farming"],
+      "color": "#9d9586"
+    },
+    {
+      "id": "mixing-bucket",
+      "name": "Mixing Bucket",
+      "widthMeters": 3,
+      "heightMeters": 3,
+      "tags": ["crafting", "materials"],
+      "color": "#7c7266"
+    },
+    {
+      "id": "craftsmans-nook",
+      "name": "Craftsman's Nook",
+      "widthMeters": 6,
+      "heightMeters": 5,
+      "tags": ["crafting", "decor-production"],
+      "color": "#6d86c1"
+    },
+    {
+      "id": "bloomery",
+      "name": "Bloomery",
+      "widthMeters": 8,
+      "heightMeters": 6,
+      "tags": ["crafting", "smelting"],
+      "color": "#6c6f79"
+    },
+    {
+      "id": "furnace",
+      "name": "Furnace",
+      "widthMeters": 8,
+      "heightMeters": 6,
+      "tags": ["crafting", "smelting"],
+      "color": "#786861"
+    },
+    {
+      "id": "smelter",
+      "name": "Smelter",
+      "widthMeters": 10,
+      "heightMeters": 8,
+      "tags": ["crafting", "smelting"],
+      "color": "#605d67"
+    },
+    {
+      "id": "coal-burner",
+      "name": "Coal Burner",
+      "widthMeters": 6,
+      "heightMeters": 6,
+      "tags": ["crafting", "fuel"],
+      "color": "#554d4d"
+    },
+    {
+      "id": "compost-pile",
+      "name": "Compost Pile",
+      "widthMeters": 5,
+      "heightMeters": 5,
+      "tags": ["crafting", "farming"],
+      "color": "#6f8054"
+    },
+    {
+      "id": "distillery",
+      "name": "Distillery",
+      "widthMeters": 8,
+      "heightMeters": 6,
+      "tags": ["crafting", "production"],
+      "color": "#7d5f74"
+    },
+    {
+      "id": "apiary",
+      "name": "Apiary",
+      "widthMeters": 6,
+      "heightMeters": 6,
+      "tags": ["harvesting", "animal", "farming"],
+      "color": "#d8b44c"
+    },
+    {
+      "id": "farm",
+      "name": "Farm",
+      "widthMeters": 18,
+      "heightMeters": 18,
+      "tags": ["harvesting", "farming"],
+      "color": "#87a94a"
+    },
+    {
+      "id": "garden",
+      "name": "Garden",
+      "widthMeters": 8,
+      "heightMeters": 8,
+      "tags": ["harvesting", "farming"],
+      "color": "#6ca85c"
+    },
+    {
+      "id": "orchard",
+      "name": "Orchard",
+      "widthMeters": 18,
+      "heightMeters": 18,
+      "tags": ["harvesting", "farming"],
+      "color": "#7abf67"
+    },
+    {
+      "id": "forester",
+      "name": "Forester",
+      "widthMeters": 10,
+      "heightMeters": 8,
+      "tags": ["harvesting", "wood"],
+      "color": "#558a54"
+    },
+    {
+      "id": "foraging-camp",
+      "name": "Foraging Camp",
+      "widthMeters": 7,
+      "heightMeters": 6,
+      "tags": ["harvesting", "gathering"],
+      "color": "#6e9b5c"
+    },
+    {
+      "id": "foraging-hut",
+      "name": "Foraging Hut",
+      "widthMeters": 8,
+      "heightMeters": 6,
+      "tags": ["harvesting", "gathering"],
+      "color": "#648d57"
+    },
+    {
+      "id": "foraging-lodge",
+      "name": "Foraging Lodge",
+      "widthMeters": 12,
+      "heightMeters": 8,
+      "tags": ["harvesting", "gathering"],
+      "color": "#5c8352"
+    },
+    {
+      "id": "logging-camp",
+      "name": "Logging Camp",
+      "widthMeters": 12,
+      "heightMeters": 8,
+      "tags": ["harvesting", "wood"],
+      "color": "#6a7449"
+    },
+    {
+      "id": "lumberjack",
+      "name": "Lumberjack",
+      "widthMeters": 10,
+      "heightMeters": 8,
+      "tags": ["harvesting", "wood"],
+      "color": "#6d6e47"
+    },
+    {
+      "id": "lumberjack-spot",
+      "name": "Lumberjack Spot",
+      "widthMeters": 4,
+      "heightMeters": 4,
+      "tags": ["harvesting", "wood", "marker"],
+      "color": "#6c6a4c"
+    },
+    {
+      "id": "mining",
+      "name": "Mining",
+      "widthMeters": 6,
+      "heightMeters": 6,
+      "tags": ["harvesting", "ore"],
+      "color": "#6f777f"
+    },
+    {
+      "id": "mining-camp",
+      "name": "Mining Camp",
+      "widthMeters": 12,
+      "heightMeters": 8,
+      "tags": ["harvesting", "ore"],
+      "color": "#65707b"
+    },
+    {
+      "id": "mining-hut",
+      "name": "Mining Hut",
+      "widthMeters": 10,
+      "heightMeters": 8,
+      "tags": ["harvesting", "ore"],
+      "color": "#5e6871"
+    },
+    {
+      "id": "mud-collector",
+      "name": "Mud Collector",
+      "widthMeters": 5,
+      "heightMeters": 5,
+      "tags": ["harvesting", "materials"],
+      "color": "#7d6c55"
+    },
+    {
+      "id": "pit",
+      "name": "Pit",
+      "widthMeters": 8,
+      "heightMeters": 8,
+      "tags": ["harvesting", "materials"],
+      "color": "#776450"
+    },
+    {
+      "id": "woodcutting",
+      "name": "Woodcutting",
+      "widthMeters": 6,
+      "heightMeters": 6,
+      "tags": ["harvesting", "wood"],
+      "color": "#6b6b49"
+    },
+    {
+      "id": "birds-coop",
+      "name": "Birds Coop",
+      "widthMeters": 8,
+      "heightMeters": 6,
+      "tags": ["animal", "housing"],
+      "color": "#b79f52"
+    },
+    {
+      "id": "butchery",
+      "name": "Butchery",
+      "widthMeters": 8,
+      "heightMeters": 6,
+      "tags": ["animal", "processing"],
+      "color": "#9c5f5a"
+    },
+    {
+      "id": "fishing-camp",
+      "name": "Fishing Camp",
+      "widthMeters": 10,
+      "heightMeters": 8,
+      "tags": ["animal", "water", "gathering"],
+      "color": "#4f8da5"
+    },
+    {
+      "id": "hunters-camp",
+      "name": "Hunters Camp",
+      "widthMeters": 10,
+      "heightMeters": 8,
+      "tags": ["animal", "gathering"],
+      "color": "#7c6847"
+    },
+    {
+      "id": "hunters-lodge",
+      "name": "Hunter's Lodge",
+      "widthMeters": 12,
+      "heightMeters": 8,
+      "tags": ["animal", "gathering"],
+      "color": "#755f43"
+    },
+    {
+      "id": "livestock-barn",
+      "name": "Livestock Barn",
+      "widthMeters": 16,
+      "heightMeters": 12,
+      "tags": ["animal", "storage", "farming"],
+      "color": "#a17f4f"
+    },
+    {
+      "id": "trappers-camp",
+      "name": "Trappers Camp",
+      "widthMeters": 8,
+      "heightMeters": 6,
+      "tags": ["animal", "gathering"],
+      "color": "#7d6848"
+    },
+    {
+      "id": "water-collector",
+      "name": "Water Collector",
+      "widthMeters": 5,
+      "heightMeters": 5,
+      "tags": ["water", "utility"],
+      "color": "#5d96b0"
+    },
+    {
+      "id": "well",
+      "name": "Well",
+      "widthMeters": 5,
+      "heightMeters": 5,
+      "tags": ["water", "utility"],
+      "color": "#5f8fb2"
+    },
+    {
+      "id": "fence",
+      "name": "Fence",
+      "widthMeters": 8,
+      "heightMeters": 2,
+      "tags": ["defense", "boundary"],
+      "color": "#8b775b"
+    },
+    {
+      "id": "guard-post",
+      "name": "Guard Post",
+      "widthMeters": 6,
+      "heightMeters": 6,
+      "tags": ["defense", "watchtower"],
+      "color": "#7b828d"
+    },
+    {
+      "id": "staging-ground",
+      "name": "Staging Ground",
+      "widthMeters": 12,
+      "heightMeters": 10,
+      "tags": ["defense", "military"],
+      "color": "#6b7280"
+    },
+    {
+      "id": "travel-sign",
+      "name": "Travel Sign",
+      "widthMeters": 3,
+      "heightMeters": 3,
+      "tags": ["travel", "utility"],
+      "color": "#5b8cb1"
+    },
+    {
+      "id": "small-caravan-station",
+      "name": "Small Caravan Station",
+      "widthMeters": 14,
+      "heightMeters": 10,
+      "tags": ["travel", "logistics"],
+      "color": "#5980a7"
+    },
+    {
+      "id": "river-dock",
+      "name": "River Dock",
+      "widthMeters": 16,
+      "heightMeters": 8,
+      "tags": ["travel", "water", "logistics"],
+      "color": "#4a8098"
+    },
+    {
+      "id": "dockyard",
+      "name": "Dockyard",
+      "widthMeters": 20,
+      "heightMeters": 12,
+      "tags": ["travel", "water", "production"],
+      "color": "#456f8d"
+    },
+    {
+      "id": "market",
+      "name": "Market",
+      "widthMeters": 10,
+      "heightMeters": 8,
+      "tags": ["trade", "management"],
+      "color": "#8a6ea2"
+    },
+    {
+      "id": "dirt-road",
+      "name": "Dirt Road",
+      "widthMeters": 12,
+      "heightMeters": 4,
+      "tags": ["road", "infrastructure"],
+      "color": "#8b7760"
+    },
+    {
+      "id": "scouts-lookout",
+      "name": "Scout's Lookout",
+      "widthMeters": 6,
+      "heightMeters": 6,
+      "tags": ["village", "improvement", "visibility"],
+      "color": "#5f7f9f"
+    },
+    {
+      "id": "village-food-sorting-bench",
+      "name": "Village Food Sorting Bench",
+      "widthMeters": 4,
+      "heightMeters": 3,
+      "tags": ["village", "improvement", "food"],
+      "color": "#94855b"
+    },
+    {
+      "id": "village-herbalists-workstation",
+      "name": "Village Herbalist's Workstation",
+      "widthMeters": 6,
+      "heightMeters": 5,
+      "tags": ["village", "improvement", "health"],
+      "color": "#6d996a"
+    },
+    {
+      "id": "village-laundry-place",
+      "name": "Village Laundry Place",
+      "widthMeters": 8,
+      "heightMeters": 5,
+      "tags": ["village", "improvement", "utility"],
+      "color": "#7c8fb4"
+    },
+    {
+      "id": "village-log-cutting-station",
+      "name": "Village Log Cutting Station",
+      "widthMeters": 8,
+      "heightMeters": 4,
+      "tags": ["village", "improvement", "wood"],
+      "color": "#8a7c57"
+    },
+    {
+      "id": "village-log-splitting-place",
+      "name": "Village Log Splitting Place",
+      "widthMeters": 8,
+      "heightMeters": 4,
+      "tags": ["village", "improvement", "wood"],
+      "color": "#867954"
+    },
+    {
+      "id": "village-woodcutters-station",
+      "name": "Village Woodcutter's Station",
+      "widthMeters": 8,
+      "heightMeters": 5,
+      "tags": ["village", "improvement", "wood"],
+      "color": "#7b7552"
+    },
+    {
+      "id": "village-herb-garden",
+      "name": "Village Herb Garden",
+      "widthMeters": 10,
+      "heightMeters": 10,
+      "tags": ["village", "improvement", "farming"],
+      "color": "#60a86d"
+    },
+    {
+      "id": "village-house",
+      "name": "Village House",
+      "widthMeters": 12,
+      "heightMeters": 8,
+      "tags": ["village", "improvement", "housing"],
+      "color": "#d79a67"
+    },
+    {
+      "id": "village-well",
+      "name": "Village Well",
+      "widthMeters": 5,
+      "heightMeters": 5,
+      "tags": ["village", "improvement", "water"],
+      "color": "#6895b8"
+    },
+    {
+      "id": "village-belltower",
+      "name": "Village Belltower",
+      "widthMeters": 8,
+      "heightMeters": 8,
+      "tags": ["village", "improvement", "defense"],
+      "color": "#778197"
+    },
+    {
+      "id": "village-granary",
+      "name": "Village Granary",
+      "widthMeters": 12,
+      "heightMeters": 10,
+      "tags": ["village", "improvement", "storage"],
+      "color": "#a18b55"
+    },
+    {
+      "id": "village-fishing-pier",
+      "name": "Village Fishing Pier",
+      "widthMeters": 14,
+      "heightMeters": 6,
+      "tags": ["village", "improvement", "water"],
+      "color": "#4d8ca5"
+    },
+    {
+      "id": "village-vault",
+      "name": "Village Vault",
+      "widthMeters": 12,
+      "heightMeters": 10,
+      "tags": ["village", "improvement", "storage"],
+      "color": "#6d7683"
+    },
+    {
+      "id": "village-archery-range",
+      "name": "Village Archery Range",
+      "widthMeters": 14,
+      "heightMeters": 10,
+      "tags": ["village", "improvement", "military"],
+      "color": "#8c7848"
+    },
+    {
+      "id": "village-barracks",
+      "name": "Village Barracks",
+      "widthMeters": 16,
+      "heightMeters": 12,
+      "tags": ["village", "improvement", "military"],
+      "color": "#6d6d78"
+    },
+    {
+      "id": "village-cattle-pens",
+      "name": "Village Cattle Pens",
+      "widthMeters": 16,
+      "heightMeters": 12,
+      "tags": ["village", "improvement", "animal"],
+      "color": "#9c8452"
+    },
+    {
+      "id": "village-training-grounds",
+      "name": "Village Training Grounds",
+      "widthMeters": 14,
+      "heightMeters": 10,
+      "tags": ["village", "improvement", "military"],
+      "color": "#7a745a"
+    }
+  ]
+}

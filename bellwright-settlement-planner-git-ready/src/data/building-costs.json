@@ -1,0 +1,2525 @@
+{
+  "version": 1,
+  "source": "Bellwright Wiki community pages via Fandom MediaWiki API",
+  "retrievedAt": "2026-04-18",
+  "notes": "Entries marked 'unknown' or 'partial' reflect pages that were missing or incomplete on Bellwright Wiki when this dataset was refreshed.",
+  "entries": [
+    {
+      "buildingId": "personal-shack",
+      "buildingName": "Personal Shack",
+      "pageTitle": "Personal Shack",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Personal_Shack",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Wood",
+          "amount": 10
+        },
+        {
+          "material": "Flax",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "buildingId": "housing-tent",
+      "buildingName": "Housing Tent",
+      "pageTitle": "Housing Tent",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Housing_Tent",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Wood",
+          "amount": 9
+        },
+        {
+          "material": "Flax",
+          "amount": 6
+        },
+        {
+          "material": "Log",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "buildingId": "house",
+      "buildingName": "House",
+      "pageTitle": "House",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/House",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Log",
+          "amount": 4
+        },
+        {
+          "material": "Rope",
+          "amount": 8
+        },
+        {
+          "material": "Straw",
+          "amount": 5
+        },
+        {
+          "material": "Copper Nails",
+          "amount": 4
+        },
+        {
+          "material": "Thatch",
+          "amount": 5
+        },
+        {
+          "material": "Wooden Plank",
+          "amount": 5
+        },
+        {
+          "material": "Wood",
+          "amount": 15
+        }
+      ]
+    },
+    {
+      "buildingId": "big-house",
+      "buildingName": "Big House",
+      "pageTitle": "Big House",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Big_House",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Cob",
+          "amount": 27
+        },
+        {
+          "material": "Cured Rope",
+          "amount": 8
+        },
+        {
+          "material": "Hardwood Plank",
+          "amount": 11
+        },
+        {
+          "material": "Hardwood Log",
+          "amount": 11
+        },
+        {
+          "material": "Thatch",
+          "amount": 16
+        }
+      ]
+    },
+    {
+      "buildingId": "cabin",
+      "buildingName": "Cabin",
+      "pageTitle": "Cabin",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Cabin",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Log",
+          "amount": 12
+        },
+        {
+          "material": "Straw",
+          "amount": 8
+        },
+        {
+          "material": "Wood",
+          "amount": 12
+        },
+        {
+          "material": "Rope",
+          "amount": 8
+        },
+        {
+          "material": "Wooden Plank",
+          "amount": 5
+        },
+        {
+          "material": "Thatch",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "buildingId": "cottage",
+      "buildingName": "Cottage",
+      "pageTitle": "Cottage",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Cottage",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Wooden Plank",
+          "amount": 15
+        },
+        {
+          "material": "Thatch",
+          "amount": 10
+        },
+        {
+          "material": "Hardwood Plank",
+          "amount": 16
+        },
+        {
+          "material": "Canvas",
+          "amount": 14
+        },
+        {
+          "material": "Cob",
+          "amount": 10
+        }
+      ]
+    },
+    {
+      "buildingId": "lodge",
+      "buildingName": "Lodge",
+      "pageTitle": "Lodge",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Lodge",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Straw",
+          "amount": 12
+        },
+        {
+          "material": "Wooden Plank",
+          "amount": 7
+        },
+        {
+          "material": "Rope",
+          "amount": 8
+        },
+        {
+          "material": "Log",
+          "amount": 5
+        },
+        {
+          "material": "Wood",
+          "amount": 15
+        },
+        {
+          "material": "Thatch",
+          "amount": 5
+        }
+      ]
+    },
+    {
+      "buildingId": "inn",
+      "buildingName": "Inn",
+      "pageTitle": "Inn",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Inn",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Cob",
+          "amount": 32
+        },
+        {
+          "material": "Cured Rope",
+          "amount": 10
+        },
+        {
+          "material": "Iron Nails",
+          "amount": 20
+        },
+        {
+          "material": "Hardwood Plank",
+          "amount": 45
+        },
+        {
+          "material": "Thatch",
+          "amount": 25
+        }
+      ]
+    },
+    {
+      "buildingId": "tavern",
+      "buildingName": "Tavern",
+      "pageTitle": "Tavern",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Tavern",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Log",
+          "amount": 8
+        },
+        {
+          "material": "Thatch",
+          "amount": 18
+        },
+        {
+          "material": "Rope",
+          "amount": 15
+        },
+        {
+          "material": "Wooden Plank",
+          "amount": 45
+        },
+        {
+          "material": "Wood",
+          "amount": 12
+        },
+        {
+          "material": "Straw",
+          "amount": 10
+        }
+      ]
+    },
+    {
+      "buildingId": "outhouse",
+      "buildingName": "Outhouse",
+      "pageTitle": "Outhouse",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Outhouse",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Log",
+          "amount": 2
+        },
+        {
+          "material": "Wood",
+          "amount": 5
+        }
+      ]
+    },
+    {
+      "buildingId": "research-desk",
+      "buildingName": "Research Desk",
+      "pageTitle": "Research Desk",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Research_Desk",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Log",
+          "amount": 2
+        },
+        {
+          "material": "Wood",
+          "amount": 10
+        },
+        {
+          "material": "Flax",
+          "amount": 5
+        }
+      ]
+    },
+    {
+      "buildingId": "town-hall",
+      "buildingName": "Town Hall",
+      "pageTitle": "Town Hall",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Town_Hall",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Wooden Plank",
+          "amount": 180
+        },
+        {
+          "material": "Thatch",
+          "amount": 65
+        },
+        {
+          "material": "Cob",
+          "amount": 50
+        },
+        {
+          "material": "Copper Nails",
+          "amount": 25
+        },
+        {
+          "material": "Raw Hide",
+          "amount": 23
+        }
+      ]
+    },
+    {
+      "buildingId": "village-hall",
+      "buildingName": "Village Hall",
+      "pageTitle": "Village Hall",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Village_Hall",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Log",
+          "amount": 15
+        },
+        {
+          "material": "Wood",
+          "amount": 90
+        },
+        {
+          "material": "Rope",
+          "amount": 30
+        },
+        {
+          "material": "Thatch",
+          "amount": 20
+        },
+        {
+          "material": "Copper Nails",
+          "amount": 15
+        },
+        {
+          "material": "Wooden Plank",
+          "amount": 80
+        }
+      ]
+    },
+    {
+      "buildingId": "camp-chest",
+      "buildingName": "Camp Chest",
+      "pageTitle": "Camp Chest",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Camp_Chest",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Flax",
+          "amount": 3
+        },
+        {
+          "material": "Wood",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "buildingId": "stockpile",
+      "buildingName": "Stockpile",
+      "pageTitle": "Stockpile",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Stockpile",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Log",
+          "amount": 5
+        },
+        {
+          "material": "Flax",
+          "amount": 5
+        },
+        {
+          "material": "Wood",
+          "amount": 10
+        }
+      ]
+    },
+    {
+      "buildingId": "barn",
+      "buildingName": "Barn",
+      "pageTitle": "Barn",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Barn",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Log",
+          "amount": 4
+        },
+        {
+          "material": "Thatch",
+          "amount": 5
+        },
+        {
+          "material": "Wood",
+          "amount": 4
+        },
+        {
+          "material": "Rope",
+          "amount": 4
+        },
+        {
+          "material": "Wooden Plank",
+          "amount": 26
+        }
+      ]
+    },
+    {
+      "buildingId": "food-cellar",
+      "buildingName": "Food Cellar",
+      "pageTitle": "Food Cellar",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Food_Cellar",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Mud",
+          "amount": 12
+        },
+        {
+          "material": "Log",
+          "amount": 5
+        },
+        {
+          "material": "Wood",
+          "amount": 8
+        },
+        {
+          "material": "Cob",
+          "amount": 7
+        },
+        {
+          "material": "Crude Stone",
+          "amount": 12
+        },
+        {
+          "material": "Wooden Plank",
+          "amount": 2
+        },
+        {
+          "material": "Copper Nails",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "buildingId": "library",
+      "buildingName": "Library",
+      "pageTitle": "Library",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Library",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Log",
+          "amount": 4
+        },
+        {
+          "material": "Thatch",
+          "amount": 12
+        },
+        {
+          "material": "Wooden Plank",
+          "amount": 22
+        },
+        {
+          "material": "Rope",
+          "amount": 8
+        }
+      ]
+    },
+    {
+      "buildingId": "warehouse",
+      "buildingName": "Warehouse",
+      "pageTitle": "Warehouse",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Warehouse",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Cob",
+          "amount": 32
+        },
+        {
+          "material": "Iron Nails",
+          "amount": 8
+        },
+        {
+          "material": "Hardwood Log",
+          "amount": 18
+        },
+        {
+          "material": "Thatch",
+          "amount": 12
+        }
+      ]
+    },
+    {
+      "buildingId": "weapon-rack",
+      "buildingName": "Weapon Rack",
+      "pageTitle": "Weapon Rack",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Weapon_Rack",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Wood",
+          "amount": 8
+        },
+        {
+          "material": "Rope",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "buildingId": "campfire",
+      "buildingName": "Campfire",
+      "pageTitle": "Campfire",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Campfire",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Wood",
+          "amount": 5
+        },
+        {
+          "material": "Crude Stone",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "buildingId": "campfire-with-cauldron",
+      "buildingName": "Campfire with Cauldron",
+      "pageTitle": "Campfire with Cauldron",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Campfire_with_Cauldron",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Wood",
+          "amount": 8
+        },
+        {
+          "material": "Crude Stone",
+          "amount": 5
+        },
+        {
+          "material": "Tin Ingot",
+          "amount": 1
+        },
+        {
+          "material": "Rope",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "buildingId": "bakery",
+      "buildingName": "Bakery",
+      "pageTitle": "Bakery",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Bakery",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Cob",
+          "amount": 21
+        },
+        {
+          "material": "Hardwood Plank",
+          "amount": 33
+        },
+        {
+          "material": "Hardwood Log",
+          "amount": 17
+        },
+        {
+          "material": "Thatch",
+          "amount": 22
+        },
+        {
+          "material": "Granite",
+          "amount": 35
+        },
+        {
+          "material": "Cured Rope",
+          "amount": 32
+        }
+      ]
+    },
+    {
+      "buildingId": "cob-oven",
+      "buildingName": "Cob Oven",
+      "pageTitle": "Cob Oven",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Cob_Oven",
+      "status": "unknown",
+      "notes": "The source page exists, but its build costs are still marked as unknown on the wiki.",
+      "materials": []
+    },
+    {
+      "buildingId": "smoking-rack",
+      "buildingName": "Smoking Rack",
+      "pageTitle": "Smoking Rack",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Smoking_Rack",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Rope",
+          "amount": 3
+        },
+        {
+          "material": "Wood",
+          "amount": 10
+        },
+        {
+          "material": "Crude Stone",
+          "amount": 5
+        },
+        {
+          "material": "Tin Ingot",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "buildingId": "smoking-rack-campfire",
+      "buildingName": "Smoking Rack Campfire",
+      "pageTitle": "Smoking Rack Campfire",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Smoking_Rack_Campfire",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Rope",
+          "amount": 3
+        },
+        {
+          "material": "Wood",
+          "amount": 10
+        },
+        {
+          "material": "Crude Stone",
+          "amount": 5
+        },
+        {
+          "material": "Tin Ingot",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "buildingId": "simple-workbench",
+      "buildingName": "Simple Workbench",
+      "pageTitle": "Simple Workbench",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Simple_Workbench",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Wood",
+          "amount": 5
+        },
+        {
+          "material": "Flax",
+          "amount": 3
+        },
+        {
+          "material": "Crude Stone",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "buildingId": "workshop",
+      "buildingName": "Workshop",
+      "pageTitle": "Workshop",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Workshop",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Cob",
+          "amount": 36
+        },
+        {
+          "material": "Hardwood Plank",
+          "amount": 38
+        },
+        {
+          "material": "Hardwood Log",
+          "amount": 21
+        },
+        {
+          "material": "Thatch",
+          "amount": 32
+        },
+        {
+          "material": "Granite",
+          "amount": 25
+        },
+        {
+          "material": "Iron Nails",
+          "amount": 12
+        },
+        {
+          "material": "Mosses",
+          "amount": 18
+        }
+      ]
+    },
+    {
+      "buildingId": "toolmaker",
+      "buildingName": "Toolmaker",
+      "pageTitle": "Toolmaker",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Toolmaker",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Log",
+          "amount": 4
+        },
+        {
+          "material": "Wood",
+          "amount": 12
+        },
+        {
+          "material": "Rope",
+          "amount": 8
+        },
+        {
+          "material": "Thatch",
+          "amount": 10
+        },
+        {
+          "material": "Copper Nails",
+          "amount": 12
+        },
+        {
+          "material": "Wooden Plank",
+          "amount": 22
+        }
+      ]
+    },
+    {
+      "buildingId": "blacksmith",
+      "buildingName": "Blacksmith",
+      "pageTitle": "Blacksmith",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Blacksmith",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Thatch",
+          "amount": 25
+        },
+        {
+          "material": "Mosses",
+          "amount": 15
+        },
+        {
+          "material": "Granite",
+          "amount": 30
+        },
+        {
+          "material": "Hardwood Plank",
+          "amount": 27
+        },
+        {
+          "material": "Hardwood Log",
+          "amount": 24
+        },
+        {
+          "material": "Steel Ingot",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "buildingId": "armourer",
+      "buildingName": "Armourer",
+      "pageTitle": "Armourer",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Armourer",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Cob",
+          "amount": 30
+        },
+        {
+          "material": "Cured Rope",
+          "amount": 12
+        },
+        {
+          "material": "Iron Nails",
+          "amount": 8
+        },
+        {
+          "material": "Hardwood Plank",
+          "amount": 18
+        },
+        {
+          "material": "Thatch",
+          "amount": 28
+        },
+        {
+          "material": "Canvas",
+          "amount": 10
+        },
+        {
+          "material": "Steel Ingot",
+          "amount": 16
+        }
+      ]
+    },
+    {
+      "buildingId": "weaver-hut",
+      "buildingName": "Weaver Hut",
+      "pageTitle": "Weaver Hut",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Weaver_Hut",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Log",
+          "amount": 6
+        },
+        {
+          "material": "Thatch",
+          "amount": 8
+        },
+        {
+          "material": "Rope",
+          "amount": 10
+        },
+        {
+          "material": "Wooden Plank",
+          "amount": 18
+        },
+        {
+          "material": "Wood",
+          "amount": 8
+        },
+        {
+          "material": "Copper Nails",
+          "amount": 8
+        }
+      ]
+    },
+    {
+      "buildingId": "weaver-loom",
+      "buildingName": "Weaver Loom",
+      "pageTitle": "Weaver Loom",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Weaver_Loom",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Wood",
+          "amount": 10
+        },
+        {
+          "material": "River Reed",
+          "amount": 13
+        },
+        {
+          "material": "Crude Stone",
+          "amount": 8
+        }
+      ]
+    },
+    {
+      "buildingId": "tanners-hut",
+      "buildingName": "Tanner's Hut",
+      "pageTitle": "Tanner's Hut",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Tanner's_Hut",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Log",
+          "amount": 6
+        },
+        {
+          "material": "Thatch",
+          "amount": 14
+        },
+        {
+          "material": "Rope",
+          "amount": 15
+        },
+        {
+          "material": "Wooden Plank",
+          "amount": 30
+        },
+        {
+          "material": "Wood",
+          "amount": 8
+        },
+        {
+          "material": "Copper Nails",
+          "amount": 8
+        }
+      ]
+    },
+    {
+      "buildingId": "tanning-rack",
+      "buildingName": "Tanning Rack",
+      "pageTitle": "Tanning Rack",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Tanning_Rack",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Wooden Plank",
+          "amount": 8
+        },
+        {
+          "material": "Wood",
+          "amount": 10
+        },
+        {
+          "material": "Rope",
+          "amount": 4
+        },
+        {
+          "material": "Copper Nails",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "buildingId": "pit-saw",
+      "buildingName": "Pit Saw",
+      "pageTitle": "Pit Saw",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Pit_Saw",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Log",
+          "amount": 5
+        },
+        {
+          "material": "Wood",
+          "amount": 6
+        },
+        {
+          "material": "Tin Ingot",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "buildingId": "lumbermill",
+      "buildingName": "Lumbermill",
+      "pageTitle": "Lumbermill",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Lumbermill",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Cob",
+          "amount": 38
+        },
+        {
+          "material": "Thatch",
+          "amount": 26
+        },
+        {
+          "material": "Hardwood Plank",
+          "amount": 32
+        },
+        {
+          "material": "Hardwood Log",
+          "amount": 16
+        },
+        {
+          "material": "Mosses",
+          "amount": 33
+        }
+      ]
+    },
+    {
+      "buildingId": "thresher",
+      "buildingName": "Thresher",
+      "pageTitle": "Thresher",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Thresher",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Wood",
+          "amount": 10
+        },
+        {
+          "material": "Tin Ingot",
+          "amount": 1
+        },
+        {
+          "material": "Log",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "buildingId": "windmill",
+      "buildingName": "Windmill",
+      "pageTitle": "Windmill",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Windmill",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Cob",
+          "amount": 22
+        },
+        {
+          "material": "Iron Nails",
+          "amount": 20
+        },
+        {
+          "material": "Hardwood Plank",
+          "amount": 28
+        },
+        {
+          "material": "Hardwood Log",
+          "amount": 29
+        },
+        {
+          "material": "Thatch",
+          "amount": 28
+        }
+      ]
+    },
+    {
+      "buildingId": "mixing-bucket",
+      "buildingName": "Mixing Bucket",
+      "pageTitle": "Mixing Bucket",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Mixing_Bucket",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Mud",
+          "amount": 10
+        },
+        {
+          "material": "Wood",
+          "amount": 10
+        },
+        {
+          "material": "Tin Ingot",
+          "amount": 1
+        },
+        {
+          "material": "Log",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "buildingId": "craftsmans-nook",
+      "buildingName": "Craftsman's Nook",
+      "pageTitle": "Craftsman's Nook",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Craftsman's_Nook",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Wood",
+          "amount": 16
+        },
+        {
+          "material": "Log",
+          "amount": 5
+        }
+      ]
+    },
+    {
+      "buildingId": "bloomery",
+      "buildingName": "Bloomery",
+      "pageTitle": "Bloomery",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Bloomery",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Crude Stone",
+          "amount": 15
+        }
+      ]
+    },
+    {
+      "buildingId": "furnace",
+      "buildingName": "Furnace",
+      "pageTitle": "Furnace",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Furnace",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Cob",
+          "amount": 15
+        },
+        {
+          "material": "Crude Stone",
+          "amount": 18
+        }
+      ]
+    },
+    {
+      "buildingId": "smelter",
+      "buildingName": "Smelter",
+      "pageTitle": "Smelter",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Smelter",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Cob",
+          "amount": 29
+        },
+        {
+          "material": "Hardwood Plank",
+          "amount": 14
+        },
+        {
+          "material": "Copper Nails",
+          "amount": 8
+        },
+        {
+          "material": "Thatch",
+          "amount": 24
+        },
+        {
+          "material": "Granite",
+          "amount": 22
+        }
+      ]
+    },
+    {
+      "buildingId": "coal-burner",
+      "buildingName": "Coal Burner",
+      "pageTitle": "Coal Burner",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Coal_Burner",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Cob",
+          "amount": 26
+        },
+        {
+          "material": "Thatch",
+          "amount": 25
+        },
+        {
+          "material": "Rope",
+          "amount": 6
+        },
+        {
+          "material": "Hardwood Log",
+          "amount": 14
+        },
+        {
+          "material": "Mosses",
+          "amount": 22
+        }
+      ]
+    },
+    {
+      "buildingId": "compost-pile",
+      "buildingName": "Compost Pile",
+      "pageTitle": "Compost Pile",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Compost_Pile",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Wood",
+          "amount": 5
+        },
+        {
+          "material": "Mud",
+          "amount": 8
+        }
+      ]
+    },
+    {
+      "buildingId": "distillery",
+      "buildingName": "Distillery",
+      "pageTitle": "Distillery",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Distillery",
+      "status": "unknown",
+      "notes": "The source page was found, but no parseable build-cost block was available.",
+      "materials": []
+    },
+    {
+      "buildingId": "apiary",
+      "buildingName": "Apiary",
+      "pageTitle": "Apiary",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Apiary",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Log",
+          "amount": 4
+        },
+        {
+          "material": "Straw",
+          "amount": 8
+        },
+        {
+          "material": "Wooden Plank",
+          "amount": 17
+        },
+        {
+          "material": "Wood",
+          "amount": 8
+        },
+        {
+          "material": "Rope",
+          "amount": 5
+        },
+        {
+          "material": "Thatch",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "buildingId": "farm",
+      "buildingName": "Farm",
+      "pageTitle": "Farm",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Farm",
+      "status": "no-cost",
+      "notes": "The source page explicitly marks this building as costing nothing to place.",
+      "materials": []
+    },
+    {
+      "buildingId": "garden",
+      "buildingName": "Garden",
+      "pageTitle": "Garden",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Garden",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Cob",
+          "amount": 15
+        },
+        {
+          "material": "Crude Stone",
+          "amount": 18
+        }
+      ]
+    },
+    {
+      "buildingId": "orchard",
+      "buildingName": "Orchard",
+      "pageTitle": "Orchard",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Orchard",
+      "status": "unknown",
+      "notes": "The source page was found, but no parseable build-cost block was available.",
+      "materials": []
+    },
+    {
+      "buildingId": "forester",
+      "buildingName": "Forester",
+      "pageTitle": "Forester",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Forester",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Log",
+          "amount": 4
+        },
+        {
+          "material": "Straw",
+          "amount": 5
+        },
+        {
+          "material": "Wooden Plank",
+          "amount": 12
+        },
+        {
+          "material": "Wood",
+          "amount": 7
+        },
+        {
+          "material": "Rope",
+          "amount": 4
+        },
+        {
+          "material": "Thatch",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "buildingId": "foraging-camp",
+      "buildingName": "Foraging Camp",
+      "pageTitle": "Foraging Camp",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Foraging_Camp",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Log",
+          "amount": 6
+        },
+        {
+          "material": "Wood",
+          "amount": 12
+        },
+        {
+          "material": "Flax",
+          "amount": 8
+        }
+      ]
+    },
+    {
+      "buildingId": "foraging-hut",
+      "buildingName": "Foraging Hut",
+      "pageTitle": "Foraging Hut",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Foraging_Hut",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Log",
+          "amount": 6
+        },
+        {
+          "material": "Thatch",
+          "amount": 9
+        },
+        {
+          "material": "Wooden Plank",
+          "amount": 14
+        },
+        {
+          "material": "Rope",
+          "amount": 12
+        },
+        {
+          "material": "Wood",
+          "amount": 5
+        },
+        {
+          "material": "Copper Nails",
+          "amount": 10
+        }
+      ]
+    },
+    {
+      "buildingId": "foraging-lodge",
+      "buildingName": "Foraging Lodge",
+      "pageTitle": "Foraging Lodge",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Foraging_Lodge",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Hardwood Log",
+          "amount": 23
+        },
+        {
+          "material": "Thatch",
+          "amount": 15
+        },
+        {
+          "material": "Cob",
+          "amount": 21
+        },
+        {
+          "material": "Hardwood Plank",
+          "amount": 25
+        },
+        {
+          "material": "Cured Rope",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "buildingId": "logging-camp",
+      "buildingName": "Logging Camp",
+      "pageTitle": "Logging Camp",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Logging_Camp",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Wood",
+          "amount": 10
+        },
+        {
+          "material": "Log",
+          "amount": 4
+        },
+        {
+          "material": "Flax",
+          "amount": 12
+        }
+      ]
+    },
+    {
+      "buildingId": "lumberjack",
+      "buildingName": "Lumberjack",
+      "pageTitle": "Lumberjack",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Lumberjack",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Log",
+          "amount": 4
+        },
+        {
+          "material": "Rope",
+          "amount": 15
+        },
+        {
+          "material": "Thatch",
+          "amount": 9
+        },
+        {
+          "material": "Wood",
+          "amount": 25
+        },
+        {
+          "material": "Wooden Plank",
+          "amount": 20
+        },
+        {
+          "material": "Copper Nails",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "buildingId": "lumberjack-spot",
+      "buildingName": "Lumberjack Spot",
+      "pageTitle": "Lumberjack Spot",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Lumberjack_Spot",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Log",
+          "amount": 3
+        },
+        {
+          "material": "Wood",
+          "amount": 8
+        }
+      ]
+    },
+    {
+      "buildingId": "mining",
+      "buildingName": "Mining",
+      "pageTitle": "Mining",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Mining",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "—",
+          "amount": 500
+        },
+        {
+          "material": "[[Strength]] 2",
+          "amount": 1000
+        },
+        {
+          "material": "Wood",
+          "amount": 14
+        },
+        {
+          "material": "Log",
+          "amount": 10
+        },
+        {
+          "material": "Flax",
+          "amount": 12
+        }
+      ]
+    },
+    {
+      "buildingId": "mining-camp",
+      "buildingName": "Mining Camp",
+      "pageTitle": "Mining Camp",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Mining_Camp",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Wood",
+          "amount": 14
+        },
+        {
+          "material": "Log",
+          "amount": 10
+        },
+        {
+          "material": "Flax",
+          "amount": 12
+        }
+      ]
+    },
+    {
+      "buildingId": "mining-hut",
+      "buildingName": "Mining Hut",
+      "pageTitle": "Mining Hut",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Mining_Hut",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Log",
+          "amount": 4
+        },
+        {
+          "material": "Rope",
+          "amount": 10
+        },
+        {
+          "material": "Thatch",
+          "amount": 8
+        },
+        {
+          "material": "Wood",
+          "amount": 20
+        },
+        {
+          "material": "Wooden Plank",
+          "amount": 22
+        },
+        {
+          "material": "Copper Nails",
+          "amount": 12
+        },
+        {
+          "material": "Crude Stone",
+          "amount": 15
+        }
+      ]
+    },
+    {
+      "buildingId": "mud-collector",
+      "buildingName": "Mud Collector",
+      "pageTitle": "Mud Collector",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Mud_Collector",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Wood",
+          "amount": 11
+        },
+        {
+          "material": "Log",
+          "amount": 5
+        },
+        {
+          "material": "Flax",
+          "amount": 12
+        }
+      ]
+    },
+    {
+      "buildingId": "pit",
+      "buildingName": "Pit",
+      "pageTitle": "Pit",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Pit",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Thatch",
+          "amount": 20
+        },
+        {
+          "material": "Hardwood Plank",
+          "amount": 35
+        },
+        {
+          "material": "Granite",
+          "amount": 40
+        },
+        {
+          "material": "Cured Rope",
+          "amount": 18
+        },
+        {
+          "material": "Steel Ingot",
+          "amount": 8
+        }
+      ]
+    },
+    {
+      "buildingId": "woodcutting",
+      "buildingName": "Woodcutting",
+      "pageTitle": "Woodcutting",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Woodcutting",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "—",
+          "amount": 500
+        },
+        {
+          "material": "Strength 1",
+          "amount": 500
+        },
+        {
+          "material": "Strength 2",
+          "amount": 500
+        },
+        {
+          "material": "Wood",
+          "amount": 10
+        },
+        {
+          "material": "Log",
+          "amount": 4
+        },
+        {
+          "material": "Flax",
+          "amount": 12
+        }
+      ]
+    },
+    {
+      "buildingId": "birds-coop",
+      "buildingName": "Birds Coop",
+      "pageTitle": "Birds Coop",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Birds_Coop",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Log",
+          "amount": 2
+        },
+        {
+          "material": "Straw",
+          "amount": 5
+        },
+        {
+          "material": "Wood",
+          "amount": 15
+        },
+        {
+          "material": "Hardwood Plank",
+          "amount": 6
+        },
+        {
+          "material": "Flax",
+          "amount": 5
+        }
+      ]
+    },
+    {
+      "buildingId": "butchery",
+      "buildingName": "Butchery",
+      "pageTitle": "Butchery",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Butchery",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Wooden Plank",
+          "amount": 8
+        },
+        {
+          "material": "Log",
+          "amount": 3
+        },
+        {
+          "material": "Copper Nails",
+          "amount": 5
+        },
+        {
+          "material": "Wood",
+          "amount": 7
+        },
+        {
+          "material": "Rope",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "buildingId": "fishing-camp",
+      "buildingName": "Fishing Camp",
+      "pageTitle": "Fishing Camp",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Fishing_Camp",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Wood",
+          "amount": 16
+        },
+        {
+          "material": "Log",
+          "amount": 8
+        },
+        {
+          "material": "Flax",
+          "amount": 11
+        }
+      ]
+    },
+    {
+      "buildingId": "hunters-camp",
+      "buildingName": "Hunters Camp",
+      "pageTitle": "Hunters Camp",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Hunters_Camp",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Log",
+          "amount": 8
+        },
+        {
+          "material": "Thatch",
+          "amount": 12
+        },
+        {
+          "material": "Rope",
+          "amount": 12
+        },
+        {
+          "material": "Wood",
+          "amount": 18
+        },
+        {
+          "material": "Wooden Plank",
+          "amount": 22
+        },
+        {
+          "material": "Copper Nails",
+          "amount": 10
+        }
+      ]
+    },
+    {
+      "buildingId": "hunters-lodge",
+      "buildingName": "Hunter's Lodge",
+      "pageTitle": "Hunter's Lodge",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Hunter's_Lodge",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Cob",
+          "amount": 24
+        },
+        {
+          "material": "Cured Rope",
+          "amount": 6
+        },
+        {
+          "material": "Iron Nails",
+          "amount": 6
+        },
+        {
+          "material": "Hardwood Plank",
+          "amount": 12
+        },
+        {
+          "material": "Thatch",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "buildingId": "livestock-barn",
+      "buildingName": "Livestock Barn",
+      "pageTitle": "Livestock barn",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Livestock_barn",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Log",
+          "amount": 2
+        },
+        {
+          "material": "Straw",
+          "amount": 5
+        },
+        {
+          "material": "Wood",
+          "amount": 15
+        },
+        {
+          "material": "Wooden Plank",
+          "amount": 6
+        },
+        {
+          "material": "Flax",
+          "amount": 5
+        }
+      ]
+    },
+    {
+      "buildingId": "trappers-camp",
+      "buildingName": "Trappers Camp",
+      "pageTitle": "Trappers Camp",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Trappers_Camp",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Log",
+          "amount": 8
+        },
+        {
+          "material": "Wood",
+          "amount": 16
+        },
+        {
+          "material": "Flax",
+          "amount": 11
+        }
+      ]
+    },
+    {
+      "buildingId": "water-collector",
+      "buildingName": "Water Collector",
+      "pageTitle": "Water Collector",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Water_Collector",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Mud",
+          "amount": 10
+        },
+        {
+          "material": "Log",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "buildingId": "well",
+      "buildingName": "Well",
+      "pageTitle": "Well",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Well",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Wooden Plank",
+          "amount": 15
+        },
+        {
+          "material": "Rope",
+          "amount": 7
+        },
+        {
+          "material": "Log",
+          "amount": 10
+        },
+        {
+          "material": "Bronze Ingot",
+          "amount": 5
+        }
+      ]
+    },
+    {
+      "buildingId": "fence",
+      "buildingName": "Fence",
+      "pageTitle": "Fence",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Fence",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Wood",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "buildingId": "guard-post",
+      "buildingName": "Guard Post",
+      "pageTitle": "Guard Post",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Guard_Post",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Log",
+          "amount": 10
+        },
+        {
+          "material": "Strap",
+          "amount": 5
+        },
+        {
+          "material": "Rope",
+          "amount": 5
+        },
+        {
+          "material": "Wooden Plank",
+          "amount": 15
+        }
+      ]
+    },
+    {
+      "buildingId": "staging-ground",
+      "buildingName": "Staging Ground",
+      "pageTitle": "Staging Ground",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Staging_Ground",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Wood",
+          "amount": 4
+        },
+        {
+          "material": "Linen",
+          "amount": 2
+        },
+        {
+          "material": "Rope",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "buildingId": "travel-sign",
+      "buildingName": "Travel Sign",
+      "pageTitle": "Travel Sign",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Travel_Sign",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Renown",
+          "amount": 150
+        },
+        {
+          "material": "Wood",
+          "amount": 5
+        },
+        {
+          "material": "Log",
+          "amount": 2
+        },
+        {
+          "material": "Crude Stone",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "buildingId": "small-caravan-station",
+      "buildingName": "Small Caravan Station",
+      "pageTitle": "Small Caravan Station",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Small_Caravan_Station",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Flax",
+          "amount": 6
+        },
+        {
+          "material": "Wood",
+          "amount": 10
+        },
+        {
+          "material": "Rope",
+          "amount": 2
+        },
+        {
+          "material": "Wooden Plank",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "buildingId": "river-dock",
+      "buildingName": "River Dock",
+      "pageTitle": "River Dock",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/River_Dock",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Wooden Plank",
+          "amount": 12
+        },
+        {
+          "material": "Hardwood Plank",
+          "amount": 8
+        },
+        {
+          "material": "Rope",
+          "amount": 12
+        },
+        {
+          "material": "Log",
+          "amount": 5
+        },
+        {
+          "material": "Copper Nails",
+          "amount": 15
+        }
+      ]
+    },
+    {
+      "buildingId": "dockyard",
+      "buildingName": "Dockyard",
+      "pageTitle": "Dockyard",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Dockyard",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Cured Rope",
+          "amount": 10
+        },
+        {
+          "material": "Hardwood Plank",
+          "amount": 20
+        },
+        {
+          "material": "Iron Nails",
+          "amount": 10
+        }
+      ]
+    },
+    {
+      "buildingId": "market",
+      "buildingName": "Market",
+      "pageTitle": "Market",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Market",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Wooden Plank",
+          "amount": 12
+        },
+        {
+          "material": "Cotton",
+          "amount": 8
+        },
+        {
+          "material": "Cured Rope",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "buildingId": "dirt-road",
+      "buildingName": "Dirt Road",
+      "pageTitle": "Dirt Road",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Dirt_Road",
+      "status": "no-cost",
+      "notes": "The source page explicitly marks this building as costing nothing to place.",
+      "materials": []
+    },
+    {
+      "buildingId": "scouts-lookout",
+      "buildingName": "Scout's Lookout",
+      "pageTitle": "Scout's Lookout",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Scout's_Lookout",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Log",
+          "amount": 8
+        },
+        {
+          "material": "Rope",
+          "amount": 3
+        },
+        {
+          "material": "Thatch",
+          "amount": 3
+        },
+        {
+          "material": "Wooden Plank",
+          "amount": 10
+        },
+        {
+          "material": "Copper Nails",
+          "amount": 5
+        },
+        {
+          "material": "Wood",
+          "amount": 14
+        },
+        {
+          "material": "Straw",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "buildingId": "village-food-sorting-bench",
+      "buildingName": "Village Food Sorting Bench",
+      "pageTitle": "Village Food Sorting Bench",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Village_Food_Sorting_Bench",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Log",
+          "amount": 3
+        },
+        {
+          "material": "Straw",
+          "amount": 5
+        }
+      ]
+    },
+    {
+      "buildingId": "village-herbalists-workstation",
+      "buildingName": "Village Herbalist's Workstation",
+      "pageTitle": "Village Herbalist's Workstation",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Village_Herbalist's_Workstation",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Log",
+          "amount": 2
+        },
+        {
+          "material": "Wood",
+          "amount": 2
+        },
+        {
+          "material": "Rope",
+          "amount": 3
+        },
+        {
+          "material": "Copper Nails",
+          "amount": 3
+        },
+        {
+          "material": "Wooden Plank",
+          "amount": 3
+        },
+        {
+          "material": "Hardwood Plank",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "buildingId": "village-laundry-place",
+      "buildingName": "Village Laundry Place",
+      "pageTitle": "Village Laundry Place",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Village_Laundry_Place",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Wooden Plank",
+          "amount": 8
+        },
+        {
+          "material": "Copper Nails",
+          "amount": 5
+        },
+        {
+          "material": "Rope",
+          "amount": 3
+        },
+        {
+          "material": "Linen",
+          "amount": 5
+        }
+      ]
+    },
+    {
+      "buildingId": "village-log-cutting-station",
+      "buildingName": "Village Log Cutting Station",
+      "pageTitle": "Village Log Cutting Station",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Village_Log_Cutting_Station",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Log",
+          "amount": 3
+        },
+        {
+          "material": "Bronze Ingot",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "buildingId": "village-log-splitting-place",
+      "buildingName": "Village Log Splitting Place",
+      "pageTitle": "Village Woodcutter's Station",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Village_Woodcutter's_Station",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Log",
+          "amount": 1
+        },
+        {
+          "material": "Copper Nails",
+          "amount": 3
+        },
+        {
+          "material": "Wooden Plank",
+          "amount": 4
+        },
+        {
+          "material": "Hardwood Log",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "buildingId": "village-woodcutters-station",
+      "buildingName": "Village Woodcutter's Station",
+      "pageTitle": "Village Woodcutter's Station",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Village_Woodcutter's_Station",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Log",
+          "amount": 1
+        },
+        {
+          "material": "Copper Nails",
+          "amount": 3
+        },
+        {
+          "material": "Wooden Plank",
+          "amount": 4
+        },
+        {
+          "material": "Hardwood Log",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "buildingId": "village-herb-garden",
+      "buildingName": "Village Herb Garden",
+      "pageTitle": "Village Herb Garden",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Village_Herb_Garden",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Construction Points",
+          "amount": 2
+        },
+        {
+          "material": "Wood",
+          "amount": 20
+        },
+        {
+          "material": "Flax",
+          "amount": 10
+        },
+        {
+          "material": "Mud",
+          "amount": 12
+        }
+      ]
+    },
+    {
+      "buildingId": "village-house",
+      "buildingName": "Village House",
+      "pageTitle": "Village House",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Village_House",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Construction Points",
+          "amount": 6
+        },
+        {
+          "material": "Log",
+          "amount": 5
+        },
+        {
+          "material": "Rope",
+          "amount": 4
+        },
+        {
+          "material": "Thatch",
+          "amount": 3
+        },
+        {
+          "material": "Wooden Plank",
+          "amount": 8
+        },
+        {
+          "material": "Copper Nails",
+          "amount": 3
+        },
+        {
+          "material": "Wood",
+          "amount": 10
+        },
+        {
+          "material": "Straw",
+          "amount": 5
+        }
+      ]
+    },
+    {
+      "buildingId": "village-well",
+      "buildingName": "Village Well",
+      "pageTitle": "Village Well",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Village_Well",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Construction Points",
+          "amount": 2
+        },
+        {
+          "material": "Wooden Plank",
+          "amount": 8
+        },
+        {
+          "material": "Rope",
+          "amount": 5
+        },
+        {
+          "material": "Log",
+          "amount": 3
+        },
+        {
+          "material": "Bronze Ingot",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "buildingId": "village-belltower",
+      "buildingName": "Village Belltower",
+      "pageTitle": "Village Belltower",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Village_Belltower",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Log",
+          "amount": 5
+        },
+        {
+          "material": "Rope",
+          "amount": 8
+        },
+        {
+          "material": "Wooden Plank",
+          "amount": 15
+        },
+        {
+          "material": "Wood",
+          "amount": 10
+        },
+        {
+          "material": "Copper Nails",
+          "amount": 7
+        }
+      ]
+    },
+    {
+      "buildingId": "village-granary",
+      "buildingName": "Village Granary",
+      "pageTitle": "Village Granary",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Village_Granary",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Construction Points",
+          "amount": 12
+        },
+        {
+          "material": "Thatch",
+          "amount": 11
+        },
+        {
+          "material": "Hardwood Log",
+          "amount": 8
+        },
+        {
+          "material": "Hardwood Plank",
+          "amount": 5
+        }
+      ]
+    },
+    {
+      "buildingId": "village-fishing-pier",
+      "buildingName": "Village Fishing Pier",
+      "pageTitle": null,
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Copper_Nails",
+      "status": "partial",
+      "notes": "No standalone Village Fishing Pier page was available on Bellwright Wiki on 2026-04-18. Copper Nails x8 is sourced from the Copper Nails construction-uses table, so this entry is partial.",
+      "materials": [
+        {
+          "material": "Copper Nails",
+          "amount": 8
+        }
+      ]
+    },
+    {
+      "buildingId": "village-vault",
+      "buildingName": "Village Vault",
+      "pageTitle": "Village Vault",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Village_Vault",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Construction Points",
+          "amount": 20
+        },
+        {
+          "material": "Hardwood Log",
+          "amount": 12
+        },
+        {
+          "material": "Hardwood Plank",
+          "amount": 10
+        },
+        {
+          "material": "Iron Nails",
+          "amount": 8
+        }
+      ]
+    },
+    {
+      "buildingId": "village-archery-range",
+      "buildingName": "Village Archery Range",
+      "pageTitle": "Village Archery Range",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Village_Archery_Range",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Construction Points",
+          "amount": 10
+        },
+        {
+          "material": "Thatch",
+          "amount": 10
+        },
+        {
+          "material": "Wooden Plank",
+          "amount": 21
+        },
+        {
+          "material": "Cured Rope",
+          "amount": 7
+        }
+      ]
+    },
+    {
+      "buildingId": "village-barracks",
+      "buildingName": "Village Barracks",
+      "pageTitle": "Village Barracks",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Village_Barracks",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Construction Points",
+          "amount": 20
+        },
+        {
+          "material": "Wooden Plank",
+          "amount": 8
+        },
+        {
+          "material": "Cotton Bolt",
+          "amount": 8
+        },
+        {
+          "material": "Cured Rope",
+          "amount": 10
+        },
+        {
+          "material": "Hardwood Plank",
+          "amount": 12
+        },
+        {
+          "material": "Iron Nails",
+          "amount": 8
+        }
+      ]
+    },
+    {
+      "buildingId": "village-cattle-pens",
+      "buildingName": "Village Cattle Pens",
+      "pageTitle": "Village Cattle Pens",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Village_Cattle_Pens",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Construction Points",
+          "amount": 14
+        },
+        {
+          "material": "Thatch",
+          "amount": 10
+        },
+        {
+          "material": "Wooden Plank",
+          "amount": 25
+        },
+        {
+          "material": "Cured Rope",
+          "amount": 8
+        }
+      ]
+    },
+    {
+      "buildingId": "village-training-grounds",
+      "buildingName": "Village Training Grounds",
+      "pageTitle": "Village Training Grounds",
+      "sourceUrl": "https://bellwright.fandom.com/wiki/Village_Training_Grounds",
+      "status": "sourced",
+      "materials": [
+        {
+          "material": "Construction Points",
+          "amount": 10
+        },
+        {
+          "material": "Wooden Plank",
+          "amount": 24
+        },
+        {
+          "material": "Cotton",
+          "amount": 12
+        },
+        {
+          "material": "Cured Rope",
+          "amount": 8
+        }
+      ]
+    }
+  ]
+}
